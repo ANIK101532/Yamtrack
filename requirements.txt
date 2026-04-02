@@ -1,10 +1,10 @@
-aiohttp==3.12.14
+aiohttp==3.13.4
 apprise==1.9.3
 beautifulsoup4==4.13.4
 celery==5.5.3
 croniter==6.0.0
-Django==5.2.2
-django-allauth[socialaccount]==65.10.0
+Django==5.2.12
+django-allauth[socialaccount]==65.14.1
 django-celery-beat==2.8.1
 django-celery-results==2.6.0
 django_debug_toolbar==5.2.0
@@ -17,10 +17,10 @@ django-simple-history==3.10.1
 django-widget-tweaks==1.5.0
 gunicorn==23.0.0
 icalendar==6.3.1
-Pillow==11.3.0
+Pillow==12.1.1
 psycopg[binary,pool]==3.2.9
 python-decouple==3.8
 redis[hiredis]==6.2.0
-requests==2.32.4
+requests==2.33.0
 requests-ratelimiter==0.7.0
 unidecode==1.4.0
